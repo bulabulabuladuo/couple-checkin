@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>小猫打卡 · 我们的异地恋小屋</title>
+  <meta name="description" content="只属于我们两个人的异地恋打卡和共享养猫小屋。">
+  <meta name="theme-color" content="#ff8fc0">
+  <meta name="color-scheme" content="light">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="小猫打卡">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="64x64" href="./icons/favicon.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+  <a class="sr-only" href="#app">跳到内容</a>
+  <div id="app">
+    <div class="boot-screen">
+      <div class="boot-cat" aria-hidden="true">🐱</div>
+      <p>正在打开我们的小屋…</p>
+    </div>
+  </div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <noscript>
+    <div style="max-width:480px;margin:60px auto;padding:24px;text-align:center;color:#4a2a4f;">
+      小猫打卡需要开启 JavaScript 才能运行，请在浏览器设置里允许 JavaScript 后刷新。
+    </div>
+  </noscript>
+  <script src="./config.js"></script>
+  <script type="module" src="./assets/app.mjs"></script>
+</body>
+</html>
