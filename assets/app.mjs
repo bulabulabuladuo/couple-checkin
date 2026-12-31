@@ -323,7 +323,7 @@ function renderGate() {
       ${!API_CONFIGURED ? '<p class="form-error" role="alert">还没有配置后端地址：请修改 config.js 里的 API_BASE_URL。</p>' : ''}
       ${ui.gateError ? `<p class="form-error" role="alert">${esc(ui.gateError)}</p>` : ''}
     </form>
-    <p class="gate-foot">异地联机 · 数据同步到云端 Deno KV<br>口令只在服务端校验</p>
+    <p class="gate-foot">异地联机 · 数据同步到 Cloudflare Workers KV<br>口令只在服务端校验</p>
   </main>`;
 }
 
@@ -952,7 +952,7 @@ function renderMe(today) {
 
     <section class="card proto-card" aria-label="设备与同步">
       <div class="proto-head"><span class="proto-badge">异地联机</span><h2 class="section-title">设备与同步</h2></div>
-      <p class="muted small">小猫、签到和记录保存在云端的 Deno KV，每 ${Math.round(SYNC_INTERVAL_MS / 1000)} 秒自动刷新。锁定只会退出本机登录、清掉本机凭证，不会删除两个人的云端记录。</p>
+      <p class="muted small">小猫、签到和记录保存在云端的 Cloudflare Workers KV，每 ${Math.round(SYNC_INTERVAL_MS / 1000)} 秒自动刷新。锁定只会退出本机登录、清掉本机凭证，不会删除两个人的云端记录。</p>
       <div class="proto-actions">
         <button type="button" class="btn btn-soft" data-action="refresh-state">${icon('refresh', 'icon-xs')} 立即刷新</button>
         <button type="button" class="btn btn-ghost" data-action="lock">${icon('lock', 'icon-xs')} 锁定并退出本机</button>
@@ -962,7 +962,7 @@ function renderMe(today) {
       <p class="mini-note">📎 正式部署到 HTTPS 后：安卓 / 桌面 Chrome 可在浏览器菜单选择“安装应用 / 添加到主屏幕”；iPhone Safari 选择“分享 → 添加到主屏幕”。</p>
     </section>
 
-    <p class="footer-note">小猫打卡 v${APP_VERSION} · 异地联机 · GitHub Pages + Deno Deploy</p>
+    <p class="footer-note">小猫打卡 v${APP_VERSION} · 异地联机 · GitHub Pages + Cloudflare Workers</p>
   </div>`;
 }
 
